@@ -1,5 +1,3 @@
-# Getting Started with M3U8Falcon
-
 This guide will help you get up and running with M3U8Falcon in just a few minutes.
 
 ## Installation
